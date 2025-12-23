@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 500vh;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+  font-family: "Playfair Display", serif;
+}
+
+/* Panels */
+.panel {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 25px;
+  text-align: center;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.9s ease;
+}
+
+.panel.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Typography */
+.title {
+  font-size: 2.6rem;
+  color: #ff4d6d;
+  margin-top: 20px;
+}
+
+.soft {
+  margin-top: 10px;
+  color: #555;
+}
+
+.script {
+  font-family: "Pacifico", cursive;
+  font-size: 1.6rem;
+  color: #ff4d6d;
+  line-height: 1.5;
+}
+
+.body {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.final {
+  font-size: 1.8rem;
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+/* Images */
+.hero-img {
+  width: 140px;
+}
+
+.side-img {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.photo-img {
+  width: 220px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+/* Music button */
+#musicBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 25px;
+  z-index: 1000;
+}
+
+/* Floating cakes */
+#float-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.float {
+  position: absolute;
+  font-size: 28px;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(110vh);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-20vh);
+    opacity: 0;
+  }
+}
